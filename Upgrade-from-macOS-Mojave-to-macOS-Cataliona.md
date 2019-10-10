@@ -21,7 +21,8 @@ $ diskutil list
    2:                 Apple_APFS Container disk1         127.8 GB   disk0s2
 
 /dev/disk2 (internal, physical):
-# (fill in details of formatted disk)
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *128.0 GB   disk2
 
 ...
 ```
