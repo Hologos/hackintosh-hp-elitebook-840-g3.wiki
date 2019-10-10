@@ -1,0 +1,1 @@
+# Upgrade from macOS Mojave 10.14.6 to macOS Cataliona 10.15
