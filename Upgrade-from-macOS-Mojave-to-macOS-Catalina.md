@@ -68,4 +68,12 @@ sudo touch /Library/Extensions
 sudo kextcache -i /
 ```
 
+Also, don't forget to disable hibernation (it can enable with the update):
+
+```bash
+sudo pmset -a hibernatemode 0
+sudo rm /var/vm/sleepimage
+sudo mkdir /var/vm/sleepimage
+```
+
 Everything else is working for me.
