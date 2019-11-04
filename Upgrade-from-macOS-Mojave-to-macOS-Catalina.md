@@ -1,1 +1,1 @@
-The articles has been moved to my [Personal blog](https://hologos.github.io/upgrade-from-macos-mojave-to-macos-catalina/).
+The articles has been moved to [My personal blog](https://hologos.github.io/upgrade-from-macos-mojave-to-macos-catalina/).
